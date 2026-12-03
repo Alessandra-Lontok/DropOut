@@ -1,0 +1,7 @@
+C:\Users\25-0271c\source\repos\Project  of DropOut Login\Project  of DropOut Login\bin\Debug\Project  of DropOut Login.exe.config
+C:\Users\25-0271c\source\repos\Project  of DropOut Login\Project  of DropOut Login\bin\Debug\Project  of DropOut Login.exe
+C:\Users\25-0271c\source\repos\Project  of DropOut Login\Project  of DropOut Login\bin\Debug\Project  of DropOut Login.pdb
+C:\Users\25-0271c\source\repos\Project  of DropOut Login\Project  of DropOut Login\obj\Debug\Project  of DropOut Login.csproj.AssemblyReference.cache
+C:\Users\25-0271c\source\repos\Project  of DropOut Login\Project  of DropOut Login\obj\Debug\Project  of DropOut Login.csproj.CoreCompileInputs.cache
+C:\Users\25-0271c\source\repos\Project  of DropOut Login\Project  of DropOut Login\obj\Debug\Project  of DropOut Login.exe
+C:\Users\25-0271c\source\repos\Project  of DropOut Login\Project  of DropOut Login\obj\Debug\Project  of DropOut Login.pdb
