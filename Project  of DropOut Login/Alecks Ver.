@@ -118,10 +118,41 @@ namespace Project__of_DropOut_Login
         public string Location { get { return location; } }
     }
 
+    internal class MonthlyView
+    {
+        private string monthName;
+        private int year;
+        private int monthDay;
+        private List<Event> events;
+
+        public MonthlyView(string monthName, int year, int monthDay, List<Event> events)
+        {
+            this.monthName = monthName;
+            this.year = year;
+            this.monthDay = monthDay;
+            this.events = events;
+        }
+    }
+
+    internal class WeeklyView
+    {
+    }
+
+    internal class DailyView
+    {
+    }
+
     internal class CalendarView
     {
+        private MonthlyView month;
+        private WeeklyView week;
+        private DailyView day;
+
+
 
     }
+
+
 
     internal class Program
     {
