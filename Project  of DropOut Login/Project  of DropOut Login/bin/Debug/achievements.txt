@@ -1,0 +1,5 @@
+A001|First Steps|Earn your first points|10
+A002|Getting Started|Reach 50 points|50
+A003|On a Roll|Reach 100 points|100
+A004|High Achiever|Reach 250 points|250
+A005|Top of the Class|Reach 500 points|500
