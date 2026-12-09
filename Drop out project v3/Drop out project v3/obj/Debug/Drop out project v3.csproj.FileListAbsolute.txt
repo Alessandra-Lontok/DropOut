@@ -1,0 +1,8 @@
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\bin\Debug\Drop out project v3.exe.config
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\bin\Debug\Drop out project v3.exe
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\bin\Debug\Drop out project v3.pdb
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\obj\Debug\Drop out project v3.csproj.AssemblyReference.cache
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\obj\Debug\Drop out project v3.csproj.CoreCompileInputs.cache
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\obj\Debug\Drop out project v3.exe
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\obj\Debug\Drop out project v3.pdb
+C:\Users\Ren\source\repos\Drop out project v3\Drop out project v3\obj\Debug\Drop out project v3.exe.config

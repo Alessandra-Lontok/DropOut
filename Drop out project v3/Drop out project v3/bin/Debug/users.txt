@@ -1,0 +1,2 @@
+test@gmail.com|password|Travis|0
+test1@gmail.com|password|France|01
