@@ -1,8 +1,0 @@
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\bin\Debug\DropOut__Alecks_Ver.WIP_.exe.config
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\bin\Debug\DropOut__Alecks_Ver.WIP_.exe
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\bin\Debug\DropOut__Alecks_Ver.WIP_.pdb
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\obj\Debug\DropOut [Alecks Ver. WIP].csproj.AssemblyReference.cache
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\obj\Debug\DropOut [Alecks Ver. WIP].csproj.CoreCompileInputs.cache
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\obj\Debug\DropOut__Alecks_Ver.WIP_.exe
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\obj\Debug\DropOut__Alecks_Ver.WIP_.pdb
-C:\Users\Alessandra\source\repos\DropOut [Alecks Ver. WIP]\DropOut [Alecks Ver. WIP]\obj\Debug\DropOut__Alecks_Ver.WIP_.exe.config
