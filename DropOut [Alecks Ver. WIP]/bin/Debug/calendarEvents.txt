@@ -1,0 +1,5 @@
+EVENT|student1@example.com|1|Mathematics Consultation|2026-12-12|08:00 AM|MATH101|None|2026-12-12
+EVENT|student2@example.com|1|English Class Discussion|2026-12-12|09:00 AM|ENG101|None|2026-12-12
+EVENT|student3@example.com|1|Science Laboratory|2026-12-12|10:00 AM|SCI101|None|2026-12-12
+EVENT|student4@example.com|1|Computer Laboratory|2026-12-12|01:00 PM|COMP101|None|2026-12-12
+EVENT|student5@example.com|1|History Lecture|2026-12-12|02:00 PM|HIST101|None|2026-12-12

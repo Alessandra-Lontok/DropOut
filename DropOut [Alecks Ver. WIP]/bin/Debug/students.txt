@@ -1,5 +1,5 @@
-1|2|Alex Santos|100
-john@gmail.com|john123|John Reyes|250
-maria@gmail.com|maria123|Maria Cruz|500
-james@gmail.com|james123|James Garcia|150
-sophia@gmail.com|sophia123|Sophia Lopez|350
+teacher1@example.com|Teach123!|Maria Santos|MATH101,SCI101
+teacher2@example.com|Teach123!|Juan Reyes|ENG101
+teacher3@example.com|Teach123!|Ana Cruz|HIST101
+teacher4@example.com|Teach123!|Pedro Garcia|COMP101
+teacher5@example.com|Teach123!|Liza Dela Rosa|FIL101

@@ -1,5 +1,5 @@
-1|1|Mr. Smith
-ms.jane@gmail.com|jane123|Ms. Jane
-mr.david@gmail.com|david123|Mr. David
-ms.anna@gmail.com|anna123|Ms. Anna
-mr.robert@gmail.com|robert123|Mr. Robert
+student1@example.com|Stud123!|Alex Rivera|120
+student2@example.com|Stud123!|Jamie Flores|95
+student3@example.com|Stud123!|Sam Mendoza|150
+student4@example.com|Stud123!|Taylor Aquino|80
+student5@example.com|Stud123!|Casey Bautista|110

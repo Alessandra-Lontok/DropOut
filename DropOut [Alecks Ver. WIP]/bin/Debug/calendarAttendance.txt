@@ -1,0 +1,5 @@
+1|student1@example.com|MATH101|2026-12-12|Present|Verified
+1|student2@example.com|ENG101|2026-12-12|Pending|Pending
+1|student3@example.com|SCI101|2026-12-12|Late|Verified
+1|student4@example.com|COMP101|2026-12-12|Pending|Pending
+1|student5@example.com|HIST101|2026-12-12|Absent|Verified

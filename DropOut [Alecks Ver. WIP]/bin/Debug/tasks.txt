@@ -1,0 +1,10 @@
+SUBJECT|student1@example.com|MATH101|General Mathematics|Maria Santos
+SUBJECT|student2@example.com|ENG101|English Communication|Juan Reyes
+SUBJECT|student3@example.com|SCI101|General Science|Maria Santos
+SUBJECT|student4@example.com|COMP101|Computer Fundamentals|Pedro Garcia
+SUBJECT|student5@example.com|HIST101|Philippine History|Ana Cruz
+TASK|student1@example.com|1|Algebra Worksheet|2026-12-15|MATH101|20|0
+TASK|student2@example.com|1|English Essay|2026-12-16|ENG101|25|1
+TASK|student3@example.com|1|Science Activity|2026-12-17|SCI101|20|0
+TASK|student4@example.com|1|Basic Programming Exercise|2026-12-18|COMP101|30|0
+TASK|student5@example.com|1|History Reflection Paper|2026-12-19|HIST101|25|1
