@@ -1,0 +1,532 @@
+﻿
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+class CalendarEvent
+{
+    public string Title { get; set; }
+    public DateTime Date { get; set; }
+    public string Time { get; set; }
+    public string Category { get; set; }
+
+    public CalendarEvent(string title, DateTime date, string time, string category)
+    {
+        Title = title;
+        Date = date;
+        Time = time;
+        Category = category;
+    }
+}
+
+class Program
+{
+    static List<CalendarEvent> events = new List<CalendarEvent>();
+
+    static DateTime currentDate = DateTime.Today;
+    static DateTime selectedDate = DateTime.Today;
+
+    // CALENDAR COLORS
+    static ConsoleColor calendarBackground = ConsoleColor.Black;
+    static ConsoleColor calendarText = ConsoleColor.Gray;
+    static ConsoleColor selectedBackground = ConsoleColor.DarkBlue;
+    static ConsoleColor selectedText = ConsoleColor.White;
+    static ConsoleColor todayColor = ConsoleColor.Green;
+    static ConsoleColor eventColor = ConsoleColor.Yellow;
+    static ConsoleColor titleColor = ConsoleColor.Cyan;
+
+    static void Main()
+    {
+        while (true)
+        {
+            Console.BackgroundColor = calendarBackground;
+            Console.Clear();
+
+            DisplayCalendar();
+
+            ConsoleKeyInfo key = Console.ReadKey(true);
+
+            switch (key.Key)
+            {
+                case ConsoleKey.LeftArrow:
+                    selectedDate = selectedDate.AddDays(-1);
+                    currentDate = selectedDate;
+                    break;
+
+                case ConsoleKey.RightArrow:
+                    selectedDate = selectedDate.AddDays(1);
+                    currentDate = selectedDate;
+                    break;
+
+                case ConsoleKey.UpArrow:
+                    selectedDate = selectedDate.AddDays(-7);
+                    currentDate = selectedDate;
+                    break;
+
+                case ConsoleKey.DownArrow:
+                    selectedDate = selectedDate.AddDays(7);
+                    currentDate = selectedDate;
+                    break;
+
+                case ConsoleKey.Enter:
+                    ViewEvents();
+                    break;
+
+                case ConsoleKey.A:
+                    AddEvent();
+                    break;
+
+                case ConsoleKey.V:
+                    ViewAllEvents();
+                    break;
+
+                case ConsoleKey.D:
+                    DeleteEvent();
+                    break;
+
+                case ConsoleKey.T:
+                    selectedDate = DateTime.Today;
+                    currentDate = DateTime.Today;
+                    break;
+
+                case ConsoleKey.C:
+                    CustomizeColors();
+                    break;
+
+                case ConsoleKey.Escape:
+                    Console.ResetColor();
+                    Console.Clear();
+                    Console.WriteLine("Thank you for using Calendar App!");
+                    return;
+            }
+        }
+    }
+
+    // DISPLAY CALENDAR
+    static void DisplayCalendar()
+    {
+        DateTime firstDay = new DateTime(
+            currentDate.Year,
+            currentDate.Month,
+            1
+        );
+
+        int startDay = (int)firstDay.DayOfWeek;
+
+        int daysInMonth = DateTime.DaysInMonth(
+            currentDate.Year,
+            currentDate.Month
+        );
+
+        Console.ForegroundColor = titleColor;
+
+        Console.WriteLine("========================================");
+        Console.WriteLine("          INTERACTIVE CALENDAR");
+        Console.WriteLine("========================================");
+
+        Console.ForegroundColor = calendarText;
+
+        Console.WriteLine(
+            "Today: " + DateTime.Today.ToString("MMMM dd, yyyy")
+        );
+
+        Console.WriteLine("Total Events: " + events.Count);
+
+        Console.ForegroundColor = titleColor;
+
+        Console.WriteLine("\n          " +
+            currentDate.ToString("MMMM yyyy"));
+
+        Console.ForegroundColor = calendarText;
+
+        Console.WriteLine(
+            "  Sun   Mon   Tue   Wed   Thu   Fri   Sat"
+        );
+
+        // EMPTY SPACES BEFORE FIRST DAY
+        for (int i = 0; i < startDay; i++)
+        {
+            Console.Write("      ");
+        }
+
+        // DISPLAY DAYS
+        for (int day = 1; day <= daysInMonth; day++)
+        {
+            DateTime date = new DateTime(
+                currentDate.Year,
+                currentDate.Month,
+                day
+            );
+
+            bool hasEvent = events.Any(
+                e => e.Date.Date == date.Date
+            );
+
+            Console.BackgroundColor = calendarBackground;
+            Console.ForegroundColor = calendarText;
+
+            // SELECTED DATE
+            if (date.Date == selectedDate.Date)
+            {
+                Console.BackgroundColor = selectedBackground;
+                Console.ForegroundColor = selectedText;
+            }
+            // TODAY
+            else if (date.Date == DateTime.Today)
+            {
+                Console.ForegroundColor = todayColor;
+            }
+            // DATE WITH EVENTS
+            else if (hasEvent)
+            {
+                Console.ForegroundColor = eventColor;
+            }
+
+            Console.Write("{0,5}", day);
+
+            Console.BackgroundColor = calendarBackground;
+            Console.ForegroundColor = calendarText;
+
+            Console.Write(" ");
+
+            if ((day + startDay) % 7 == 0)
+            {
+                Console.WriteLine();
+            }
+        }
+
+        Console.BackgroundColor = calendarBackground;
+        Console.ForegroundColor = calendarText;
+
+        Console.WriteLine("\n\n========================================");
+
+        Console.ForegroundColor = todayColor;
+
+        Console.WriteLine(
+            "Selected Date: " +
+            selectedDate.ToString("MMMM dd, yyyy")
+        );
+
+        Console.ForegroundColor = calendarText;
+
+        Console.WriteLine("\n========== KEYBOARD CONTROLS ==========");
+
+        Console.WriteLine("[LEFT]    Previous Day");
+        Console.WriteLine("[RIGHT]   Next Day");
+        Console.WriteLine("[UP]      Previous Week");
+        Console.WriteLine("[DOWN]    Next Week");
+        Console.WriteLine("[ENTER]   View Selected Date Events");
+        Console.WriteLine("[A]       Add Event");
+        Console.WriteLine("[V]       View All Events");
+        Console.WriteLine("[D]       Delete Event");
+        Console.WriteLine("[T]       Go To Today");
+        Console.WriteLine("[C]       Customize Colors");
+        Console.WriteLine("[ESC]     Exit");
+
+        Console.WriteLine("\n========================================");
+
+        Console.ResetColor();
+    }
+
+    // ADD EVENT
+    static void AddEvent()
+    {
+        ClearScreen();
+
+        Console.WriteLine("========== ADD EVENT ==========");
+
+        Console.Write("Event Title: ");
+        string title = Console.ReadLine() ?? "";
+
+        if (string.IsNullOrWhiteSpace(title))
+        {
+            Console.WriteLine("Event title cannot be empty!");
+            Pause();
+            return;
+        }
+
+        Console.Write(
+            "Event Date (MM/dd/yyyy) [Enter for selected date]: "
+        );
+
+        string input = Console.ReadLine() ?? "";
+
+        DateTime date = selectedDate;
+
+        if (!string.IsNullOrWhiteSpace(input))
+        {
+            if (!DateTime.TryParse(input, out date))
+            {
+                Console.WriteLine("Invalid date!");
+                Pause();
+                return;
+            }
+        }
+
+        Console.Write("Event Time (hh:mm AM/PM): ");
+        string timeInput = Console.ReadLine() ?? "";
+
+        if (!DateTime.TryParse(timeInput, out DateTime parsedTime))
+        {
+            Console.WriteLine("Invalid time!");
+            Pause();
+            return;
+        }
+
+        Console.Write("Category (Personal/Work/Study): ");
+        string category = Console.ReadLine() ?? "Personal";
+
+        if (string.IsNullOrWhiteSpace(category))
+        {
+            category = "Personal";
+        }
+
+        // ADD EVENT TO LIST
+        events.Add(new CalendarEvent(
+            title,
+            date,
+            parsedTime.ToString("hh:mm tt"),
+            category
+        ));
+
+        Console.WriteLine("\nEvent added successfully!");
+
+        Pause();
+    }
+
+    // VIEW EVENTS ON SELECTED DATE
+    static void ViewEvents()
+    {
+        ClearScreen();
+
+        Console.WriteLine("========== DAILY SCHEDULE ==========");
+
+        Console.WriteLine(
+            "Date: " + selectedDate.ToString("MMMM dd, yyyy")
+        );
+
+        var selectedEvents = events
+            .Where(e => e.Date.Date == selectedDate.Date)
+            .OrderBy(e => DateTime.Parse(e.Time))
+            .ToList();
+
+        if (selectedEvents.Count == 0)
+        {
+            Console.WriteLine("\nNo events scheduled.");
+        }
+        else
+        {
+            foreach (var e in selectedEvents)
+            {
+                Console.WriteLine("\n--------------------------");
+                Console.WriteLine("Time: " + e.Time);
+                Console.WriteLine("Event: " + e.Title);
+                Console.WriteLine("Category: " + e.Category);
+            }
+        }
+
+        Console.WriteLine("\nTotal Events: " + selectedEvents.Count);
+
+        Pause();
+    }
+
+    // VIEW ALL EVENTS
+    static void ViewAllEvents()
+    {
+        ClearScreen();
+
+        Console.WriteLine("========== ALL EVENTS ==========");
+
+        if (events.Count == 0)
+        {
+            Console.WriteLine("No events available.");
+        }
+        else
+        {
+            var sortedEvents = events
+                .OrderBy(e => e.Date)
+                .ThenBy(e => DateTime.Parse(e.Time));
+
+            foreach (var e in sortedEvents)
+            {
+                Console.WriteLine(
+                    e.Date.ToString("MM/dd/yyyy") +
+                    " | " + e.Time +
+                    " | " + e.Title +
+                    " | " + e.Category
+                );
+            }
+        }
+
+        Pause();
+    }
+
+    // DELETE EVENT
+    static void DeleteEvent()
+    {
+        ClearScreen();
+
+        Console.WriteLine("========== DELETE EVENT ==========");
+
+        var selectedEvents = events
+            .Where(e => e.Date.Date == selectedDate.Date)
+            .OrderBy(e => DateTime.Parse(e.Time))
+            .ToList();
+
+        if (selectedEvents.Count == 0)
+        {
+            Console.WriteLine("No events on this date.");
+            Pause();
+            return;
+        }
+
+        for (int i = 0; i < selectedEvents.Count; i++)
+        {
+            Console.WriteLine(
+                $"{i + 1}. {selectedEvents[i].Time} - " +
+                selectedEvents[i].Title
+            );
+        }
+
+        Console.Write("\nEnter event number to delete: ");
+
+        if (int.TryParse(Console.ReadLine(), out int index)
+            && index >= 1 && index <= selectedEvents.Count)
+        {
+            events.Remove(selectedEvents[index - 1]);
+
+            Console.WriteLine("\nEvent deleted successfully!");
+        }
+        else
+        {
+            Console.WriteLine("\nInvalid selection!");
+        }
+
+        Pause();
+    }
+
+    // COLOR CUSTOMIZATION
+    static void CustomizeColors()
+    {
+        while (true)
+        {
+            ClearScreen();
+
+            Console.ForegroundColor = titleColor;
+
+            Console.WriteLine("========================================");
+            Console.WriteLine("       CALENDAR COLOR SETTINGS");
+            Console.WriteLine("========================================");
+
+            Console.ResetColor();
+
+            Console.WriteLine("\n[1] Calendar Background");
+            Console.WriteLine("[2] Calendar Text");
+            Console.WriteLine("[3] Selected Date Background");
+            Console.WriteLine("[4] Selected Date Text");
+            Console.WriteLine("[5] Today's Date");
+            Console.WriteLine("[6] Event Dates");
+            Console.WriteLine("[7] Calendar Title");
+            Console.WriteLine("[0] Back to Calendar");
+
+            Console.Write("\nSelect option: ");
+
+            string choice = Console.ReadLine() ?? "";
+
+            switch (choice)
+            {
+                case "1":
+                    calendarBackground = ChooseColor();
+                    break;
+
+                case "2":
+                    calendarText = ChooseColor();
+                    break;
+
+                case "3":
+                    selectedBackground = ChooseColor();
+                    break;
+
+                case "4":
+                    selectedText = ChooseColor();
+                    break;
+
+                case "5":
+                    todayColor = ChooseColor();
+                    break;
+
+                case "6":
+                    eventColor = ChooseColor();
+                    break;
+
+                case "7":
+                    titleColor = ChooseColor();
+                    break;
+
+                case "0":
+                    return;
+
+                default:
+                    Console.WriteLine("Invalid option!");
+                    Pause();
+                    break;
+            }
+        }
+    }
+
+    // CHOOSE COLOR
+    static ConsoleColor ChooseColor()
+    {
+        ConsoleColor[] colors =
+            (ConsoleColor[])Enum.GetValues(typeof(ConsoleColor));
+
+        ClearScreen();
+
+        Console.WriteLine("========== AVAILABLE COLORS ==========");
+
+        for (int i = 0; i < colors.Length; i++)
+        {
+            Console.ForegroundColor = colors[i];
+
+            Console.WriteLine(
+                $"{i + 1}. {colors[i]}"
+            );
+        }
+
+        Console.ResetColor();
+
+        Console.Write("\nChoose color number (1-16): ");
+
+        if (int.TryParse(Console.ReadLine(), out int choice))
+        {
+            if (choice >= 1 && choice <= colors.Length)
+            {
+                Console.WriteLine("\nColor successfully changed!");
+
+                Pause();
+
+                return colors[choice - 1];
+            }
+        }
+
+        Console.WriteLine("\nInvalid color selection!");
+
+        Pause();
+
+        return calendarText;
+    }
+
+    // CLEAR SCREEN
+    static void ClearScreen()
+    {
+        Console.BackgroundColor = calendarBackground;
+        Console.Clear();
+    }
+
+    // PAUSE
+    static void Pause()
+    {
+        Console.WriteLine("\nPress any key to continue...");
+        Console.ReadKey(true);
+    }
+}
