@@ -621,30 +621,10 @@ namespace DropOut__Alecks_ver__PATCH_2._0
             return components;
         }
 
-        public List<GradeComponent> GetComponentsBySubject(
-            string subjectCode)
-        {
-            return components
-                .Where(c => c.SubjectCode.Equals(
-                    subjectCode,
-                    StringComparison.OrdinalIgnoreCase))
-                .ToList();
-        }
-
         public void AddComponent(GradeComponent component)
         {
             if (component != null)
                 components.Add(component);
-        }
-
-        public GradeComponent FindComponent(
-            string subjectCode, string componentName)
-        {
-            return components.FirstOrDefault(c =>
-                c.SubjectCode.Equals(subjectCode,
-                    StringComparison.OrdinalIgnoreCase) &&
-                c.ComponentName.Equals(componentName,
-                    StringComparison.OrdinalIgnoreCase));
         }
 
         public void RemoveComponent(GradeComponent component)
