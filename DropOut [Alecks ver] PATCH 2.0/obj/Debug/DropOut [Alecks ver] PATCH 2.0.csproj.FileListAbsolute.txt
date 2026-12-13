@@ -1,0 +1,8 @@
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\bin\Debug\DropOut [Alecks ver] PATCH 2.0.exe.config
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\bin\Debug\DropOut [Alecks ver] PATCH 2.0.exe
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\bin\Debug\DropOut [Alecks ver] PATCH 2.0.pdb
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\obj\Debug\DropOut [Alecks ver] PATCH 2.0.csproj.AssemblyReference.cache
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\obj\Debug\DropOut [Alecks ver] PATCH 2.0.csproj.CoreCompileInputs.cache
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\obj\Debug\DropOut [Alecks ver] PATCH 2.0.exe
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\obj\Debug\DropOut [Alecks ver] PATCH 2.0.pdb
+C:\Users\Alessandra\source\repos\DropOut [Alecks ver] PATCH 2.0\DropOut [Alecks ver] PATCH 2.0\obj\Debug\DropOut [Alecks ver] PATCH 2.0.exe.config

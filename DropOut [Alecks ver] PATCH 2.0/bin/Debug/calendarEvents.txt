@@ -1,0 +1,14 @@
+EVENT|student2@gmail.com|1|Programming Lecture|2026-12-14|08:00 AM|CS101|Weekly|2027-01-31
+EVENT|student2@gmail.com|2|Computer Systems Lecture|2026-12-14|10:00 AM|IT102|Weekly|2027-01-31
+EVENT|student2@gmail.com|3|Group Programming Activity|2026-12-15|01:00 PM|CS101|None|2026-12-15
+EVENT|student3@gmail.com|1|Mathematics Lecture|2026-12-14|09:00 AM|MATH101|Weekly|2027-01-31
+EVENT|student3@gmail.com|2|English Communication|2026-12-14|01:00 PM|ENG101|Weekly|2027-01-31
+EVENT|student3@gmail.com|3|Mathematics Consultation|2026-12-15|10:00 AM|MATH101|None|2026-12-15
+EVENT|student4@gmail.com|1|Science Lecture|2026-12-14|08:00 AM|SCI101|Weekly|2027-01-31
+EVENT|student4@gmail.com|2|Object Oriented Programming|2026-12-14|10:00 AM|CS102|Weekly|2027-01-31
+EVENT|student4@gmail.com|3|Science Laboratory|2026-12-15|01:00 PM|SCI101|None|2026-12-15
+EVENT|student1@gmail.com|3|Programming Laboratory|2026-12-14|01:00 PM|CS101|Weekly|2027-01-31
+EVENT|student1@gmail.com|1|Programming Lecture|2026-12-14|08:00 AM|CS101|Weekly|2027-01-31
+EVENT|student1@gmail.com|2|Computer Systems Lecture|2026-12-14|10:00 AM|IT102|Weekly|2027-01-31
+EVENT|student1@gmail.com|4|Programming Lecture|2026-12-15|08:00 AM|CS101|Weekly|2027-01-31
+EVENT|student1@gmail.com|5|Genshin Tournament|2026-12-17|10:00 AM|None|None|2026-12-17

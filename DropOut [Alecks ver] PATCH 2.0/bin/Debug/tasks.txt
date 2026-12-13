@@ -1,0 +1,19 @@
+SUBJECT|student2@gmail.com|CS101|Introduction to Programming|Mr. Anderson
+SUBJECT|student2@gmail.com|IT102|Computer Systems|Mr. Anderson
+TASK|student2@gmail.com|1|Programming Activity 1|2026-12-16|CS101|20|1
+TASK|student2@gmail.com|2|Programming Activity 2|2026-12-20|CS101|30|0
+TASK|student2@gmail.com|3|Computer Hardware Research|2026-12-18|IT102|15|0
+SUBJECT|student3@gmail.com|MATH101|College Mathematics|Ms. Williams
+SUBJECT|student3@gmail.com|ENG101|Communication Skills|Ms. Williams
+TASK|student3@gmail.com|1|Mathematics Worksheet|2026-12-17|MATH101|20|1
+TASK|student3@gmail.com|2|Essay Writing|2026-12-22|ENG101|25|0
+SUBJECT|student4@gmail.com|SCI101|General Science|Mr. Thompson
+SUBJECT|student4@gmail.com|CS102|Object Oriented Programming|Mr. Thompson
+TASK|student4@gmail.com|1|Science Laboratory Report|2026-12-19|SCI101|20|1
+TASK|student4@gmail.com|2|OOP Programming Exercise|2026-12-21|CS102|25|0
+SUBJECT|student1@gmail.com|CS101|Introduction to Programming|Mr. Anderson
+SUBJECT|student1@gmail.com|IT102|Computer Systems|Mr. Anderson
+TASK|student1@gmail.com|4|Contradiction|2026-12-15|CS101|1|0
+TASK|student1@gmail.com|1|Programming Activity 1|2026-12-16|CS101|1|1
+TASK|student1@gmail.com|3|Computer Hardware Research|2026-12-18|IT102|1|0
+TASK|student1@gmail.com|2|Programming Activity 2|2026-12-20|CS101|1|1
