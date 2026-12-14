@@ -859,10 +859,12 @@ namespace DropOut__Alecks_ver__PATCH_2._0
 
                     case "10":
                         user.contactCAPS();
+                        Pause();
                         break;
 
                     case "11":
                         user.contactSupport();
+                        Pause();
                         break;
 
                     case "X":
@@ -2192,13 +2194,13 @@ namespace DropOut__Alecks_ver__PATCH_2._0
                 Console.WriteLine("[2] View Assigned Subjects");
                 Console.WriteLine("[3] Manage Attendance");
                 Console.WriteLine("[4] Contact Support");
-                Console.WriteLine("[5] Log Out");
+                Console.WriteLine("[X] Log Out");
 
                 Console.Write("Choose an option: ");
 
                 string choice = Console.ReadLine();
 
-                switch (choice)
+                switch (choice.ToUpper())
                 {
                     case "1":
                         TeacherDashboard(user);
@@ -2217,7 +2219,7 @@ namespace DropOut__Alecks_ver__PATCH_2._0
                         Pause();
                         break;
 
-                    case "5":
+                    case "X":
                         running = false;
                         break;
 
